@@ -10,7 +10,7 @@
 
 Esta wiki se divide en secciones que te ayudarán a comprender y trabajar con UTN App:
 
-1. [**Configuración del Entorno**](#configuración-del-entorno): Guía paso a paso para preparar tu entorno de desarrollo.
+1. [**Configuración del Entorno**](/wiki/Configuración-del-Entorno): Guía paso a paso para preparar tu entorno de desarrollo.
 2. [**Guía de Usuario**](#guía-de-usuario): Instrucciones detalladas sobre cómo utilizar la aplicación como aspirante o super usuario.
 3. [**Contribución**](#contribución): Información para colaboradores que deseen mejorar o expandir la aplicación.
 4. [**Preguntas Frecuentes**](#preguntas-frecuentes): Respuestas a preguntas comunes sobre UTN App.
