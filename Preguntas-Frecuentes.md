@@ -8,7 +8,7 @@ Esta sección contiene respuestas a preguntas comunes sobre UTN App - Gestor de 
    - UTN App - Gestor de Documentos con Firebase es una aplicación web desarrollada para gestionar la documentación de aspirantes a la Tecnicatura Universitaria en Programación en la UTN de San Rafael.
 
 **2. ¿Cómo puedo acceder a la aplicación?**
-   - Puedes acceder a la aplicación desde tu navegador web visitando la URL proporcionada por la institución UTN de San Rafael.
+   - Puedes acceder a la aplicación desde tu navegador web visitando la URL proporcionada.
 
 **3. ¿Qué debo hacer si olvidé mi contraseña?**
    - Si olvidaste tu contraseña, puedes utilizar la opción de "Recuperar Contraseña" en la página de inicio de sesión. Sigue las instrucciones para restablecer tu contraseña.
@@ -30,7 +30,7 @@ Esta sección contiene respuestas a preguntas comunes sobre UTN App - Gestor de 
    - Los super usuarios son administradores de la aplicación. Pueden gestionar la información de aspirantes, marcar la documentación como aprobada o rechazada y realizar tareas administrativas en la aplicación.
 
 **8. ¿Cómo me convierto en super usuario?**
-   - La designación de super usuario generalmente es realizada por un administrador del sistema. Debes ponerte en contacto con el equipo de administración de la institución UTN de San Rafael.
+   - La designación de super usuario generalmente es realizada por un administrador del sistema. 
 
 **9. ¿Cómo gestiono la documentación de los aspirantes como super usuario?**
    - Accede a la sección de gestión de aspirantes en tu perfil de super usuario. Desde allí, puedes editar la información de los aspirantes, marcar la documentación como aprobada o rechazada y gestionar su estado.
