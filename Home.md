@@ -65,10 +65,6 @@ Finalmente, llegamos al lanzamiento de la aplicación:
 Este proceso de desarrollo nos llevó desde la idea inicial hasta la creación de una herramienta útil y eficiente para la gestión de documentos de aspirantes. A medida que continuamos mejorando UTN App, te invitamos a unirte a nosotros en este emocionante viaje.
 
 
-## Comenzando
-
-Si eres nuevo en UTN App, te recomendamos comenzar con la [**Configuración del Entorno**](https://github.com/CodeSystem2022/UTN-app-firebase-gestor-documentos/wiki/Configuraci%C3%B3n-del-Entorno) para preparar tu sistema y luego dirigirte a la [**Guía de Usuario**](https://github.com/CodeSystem2022/UTN-app-firebase-gestor-documentos/wiki/Gu%C3%ADa-de-Usuario) para conocer cómo utilizar la aplicación. Si estás interesado en contribuir al proyecto, la sección de [**Contribución**](https://github.com/CodeSystem2022/UTN-app-firebase-gestor-documentos/wiki/Contribuci%C3%B3n) te proporcionará información valiosa.
-
 ¡Gracias por ser parte de nuestro proyecto de desarrollo!
 
 
