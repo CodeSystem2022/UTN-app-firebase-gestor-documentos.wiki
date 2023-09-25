@@ -22,9 +22,11 @@ Esta wiki se divide en secciones que te ayudarán a comprender y trabajar con UT
 
 El viaje de desarrollo comenzó con la coordinación de nuestro equipo y la planificación del proyecto. Aquí algunas de las actividades clave:
 
-- **Definición del Equipo:** Reunimos un equipo de desarrolladores, diseñadores y administradores de proyecto comprometidos con la visión del proyecto.
+-**Búsqueda:** Buscamos una necesidad, fuimos a múltiples reuniones hasta conseguir un proyecto
 
-- **Investigación Inicial:** Realizamos investigaciones iniciales para comprender las necesidades de los aspirantes y los requisitos de la UTN de San Rafael.
+- **Definición del Equipo:** Somos 2 compañeros comprometidos con la visión del proyecto.
+
+- **Investigación Inicial:** Realizamos investigaciones iniciales para comprender las necesidades de los "aspirantes" y los requisitos de la "UTN de San Rafael".
 
 - **Definición de Objetivos:** Establecimos nuestros objetivos y metas para el proyecto, incluyendo la creación de un sistema eficiente de gestión de documentos.
 
