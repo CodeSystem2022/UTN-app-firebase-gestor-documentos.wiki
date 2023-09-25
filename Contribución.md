@@ -42,8 +42,5 @@ Puedes contribuir de varias maneras, incluyendo:
 
 - Siempre trabaja en base a la última versión de la rama principal del repositorio.
 
-## Contacto
-
-Si tienes preguntas, necesitas orientación o deseas discutir tu contribución antes de comenzar, no dudes en [contactarnos](wiki/Contacto). Estamos aquí para ayudarte y agradecemos tu interés en mejorar UTN App.
 
 ¡Gracias por ser parte de nuestro equipo de desarrollo!
