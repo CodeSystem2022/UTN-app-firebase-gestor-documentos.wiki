@@ -48,7 +48,7 @@ Sigue estos pasos para configurar tu entorno de desarrollo y ejecutar UTN App:
 5. **Accede a la Aplicación:**
    - Abre tu navegador web y visita `http://localhost:3000` para acceder a la aplicación.
 
-¡Listo! Tu entorno de desarrollo ahora está configurado y puedes comenzar a utilizar UTN App. Si tienes alguna pregunta o enfrentas problemas, consulta la sección de [Preguntas Frecuentes](wiki/Preguntas-Frecuentes) o [Contáctanos](wiki/Contacto) para obtener ayuda.
+¡Listo! Tu entorno de desarrollo ahora está configurado y puedes comenzar a utilizar UTN App. Si tienes alguna pregunta o enfrentas problemas, consulta la sección de [Preguntas Frecuentes](https://github.com/CodeSystem2022/UTN-app-firebase-gestor-documentos/wiki/Preguntas-Frecuentes) o [Contáctanos](https://github.com/CodeSystem2022/UTN-app-firebase-gestor-documentos/discussions) para obtener ayuda.
 
 ## Recursos Adicionales
 
