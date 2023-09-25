@@ -1,6 +1,6 @@
 # Preguntas Frecuentes
 
-Esta sección contiene respuestas a preguntas comunes sobre UTN App - Gestor de Documentos con Firebase. Si tienes alguna pregunta que no se responde aquí, no dudes en [contactarnos](wiki/Contacto) para obtener asistencia adicional.
+Esta sección contiene respuestas a preguntas comunes sobre UTN App - Gestor de Documentos con Firebase. Si tienes alguna pregunta que no se responde aquí, no dudes en [contactarnos](https://github.com/CodeSystem2022/UTN-app-firebase-gestor-documentos/discussions) para obtener asistencia adicional.
 
 ## Preguntas Generales
 
