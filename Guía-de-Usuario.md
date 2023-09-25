@@ -56,12 +56,12 @@ Esta guía está diseñada para ayudarte a entender cómo utilizar UTN App - Ges
 
 ## ¿Necesitas Ayuda?
 
-Si tienes alguna pregunta o enfrentas problemas al utilizar la aplicación, no dudes en [contactarnos](wiki/Contacto) para obtener asistencia. Nuestro equipo está aquí para ayudarte.
+Si tienes alguna pregunta o enfrentas problemas al utilizar la aplicación, no dudes en [contactarnos](https://github.com/CodeSystem2022/UTN-app-firebase-gestor-documentos/discussions) para obtener asistencia. Nuestro equipo está aquí para ayudarte.
 
 ## Recursos Adicionales
 
 Si deseas obtener más información sobre cómo utilizar la aplicación o tienes dudas específicas, consulta los siguientes recursos:
 
-- [Preguntas Frecuentes](wiki/Preguntas-Frecuentes): Respuestas a preguntas comunes sobre UTN App.
-- [Contacto](wiki/Contacto): Información de contacto para obtener asistencia.
+- [Preguntas Frecuentes](https://github.com/CodeSystem2022/UTN-app-firebase-gestor-documentos/wiki/Preguntas-Frecuentes): Respuestas a preguntas comunes sobre UTN App.
+- [Contacto](https://github.com/CodeSystem2022/UTN-app-firebase-gestor-documentos/discussions): Información de contacto para obtener asistencia.
 
