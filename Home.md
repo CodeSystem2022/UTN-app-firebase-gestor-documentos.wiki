@@ -14,11 +14,11 @@ Esta wiki se divide en secciones que te ayudarán a comprender y trabajar con UT
 2. [**Guía de Usuario**](https://github.com/CodeSystem2022/UTN-app-firebase-gestor-documentos/wiki/Gu%C3%ADa-de-Usuario): Instrucciones detalladas sobre cómo utilizar la aplicación como aspirante o super usuario.
 3. [**Contribución**](https://github.com/CodeSystem2022/UTN-app-firebase-gestor-documentos/wiki/Contribuci%C3%B3n): Información para colaboradores que deseen mejorar o expandir la aplicación.
 4. [**Preguntas Frecuentes**](https://github.com/CodeSystem2022/UTN-app-firebase-gestor-documentos/wiki/Preguntas-Frecuentes): Respuestas a preguntas comunes sobre UTN App.
-5. [**Recursos Adicionales**](#recursos-adicionales): Enlaces y referencias útiles para el desarrollo y la gestión de proyectos similares.
+5. [**Recursos Adicionales**](https://github.com/CodeSystem2022/UTN-app-firebase-gestor-documentos/wiki/Recursos-Adicionales): Enlaces y referencias útiles para el desarrollo y la gestión de proyectos similares.
 
 ## Comenzando
 
-Si eres nuevo en UTN App, te recomendamos comenzar con la [**Configuración del Entorno**](#configuración-del-entorno) para preparar tu sistema y luego dirigirte a la [**Guía de Usuario**](#guía-de-usuario) para conocer cómo utilizar la aplicación. Si estás interesado en contribuir al proyecto, la sección de [**Contribución**](#contribución) te proporcionará información valiosa.
+Si eres nuevo en UTN App, te recomendamos comenzar con la [**Configuración del Entorno**]((https://github.com/CodeSystem2022/UTN-app-firebase-gestor-documentos/wiki/Configuraci%C3%B3n-del-Entorno) para preparar tu sistema y luego dirigirte a la [**Guía de Usuario**](https://github.com/CodeSystem2022/UTN-app-firebase-gestor-documentos/wiki/Gu%C3%ADa-de-Usuario) para conocer cómo utilizar la aplicación. Si estás interesado en contribuir al proyecto, la sección de [**Contribución**](https://github.com/CodeSystem2022/UTN-app-firebase-gestor-documentos/wiki/Contribuci%C3%B3n) te proporcionará información valiosa.
 
 ¡Gracias por ser parte de UTN App!
 
