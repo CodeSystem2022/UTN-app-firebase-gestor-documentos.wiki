@@ -119,7 +119,5 @@ Este proceso de desarrollo nos llevó desde la idea inicial hasta la creación d
 2. Establece un sistema de soporte o contacto para resolver problemas y responder preguntas de los usuarios.
 3. Incluye documentación para desarrolladores sobre la estructura del proyecto y cómo realizar mantenimiento.
 
-Esta estructura abarca todos los aspectos clave del desarrollo de la aplicación y proporciona una guía sólida para el proyecto. Asegúrate de personalizarla según las necesidades específicas de tu aplicación y proyecto.
-
 
 
